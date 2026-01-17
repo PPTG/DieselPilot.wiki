@@ -18,7 +18,7 @@
 - Natomiast jeśli masz wszystkie potrzebne elementy po prostu spróbuj, być może masz inną wersję ale akurat zadziała nie ma reguły :) 
   
 
-###Version V2 "Wrench"###
+### Version V2 "Wrench" ###
 
 - Photos of my controllers on which it works/Zdjęcia moich kontrolerów, na których to działa:
  
