@@ -18,12 +18,21 @@
 - Natomiast jeśli masz wszystkie potrzebne elementy po prostu spróbuj, być może masz inną wersję ale akurat zadziała nie ma reguły :) 
   
 
-### Photos of my controllers on which it works/Zdjęcia moich kontrolerów, na których to działa: ### 
+###Version V2 "Wrench"###
 
+- Photos of my controllers on which it works/Zdjęcia moich kontrolerów, na których to działa:
+ 
 ![IMG_20260109_223352](https://github.com/user-attachments/assets/1de23130-cdca-46f9-bbbf-cf36d2c90a35)
 ![IMG_20260109_223010](https://github.com/user-attachments/assets/6ab1dce6-81a8-4804-b49a-9e1fc421e449)
 ![IMG_20260109_222952](https://github.com/user-attachments/assets/3ce1a0d0-034f-4481-86bc-d5314c74ba94)
+![IMG_20260116_215934](https://github.com/user-attachments/assets/35157faa-089b-45ea-a119-a5a6b5fcc8b7)
 <img width="500" height="600" alt="IMG_20260109_223436" src="https://github.com/user-attachments/assets/50333d4c-17df-4266-8b8a-35f1514e6fda" />
+
+##Version V1.5 "SUN"###
+- Work in progress
+
+###Version V1 "SUN"###
+- Work in progress
 
 
 
