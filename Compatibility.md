@@ -21,6 +21,7 @@
 ### Version V2 "Wrench" ###
 - Driver: Illegible/polished
 - Remote: Illegible/polished
+- Connector 3 pin triangular BLACK
 - Support ✅
 - Photos of my controllers on which it works/Zdjęcia moich kontrolerów, na których to działa
  
@@ -37,6 +38,7 @@
 ### Version V1 "SUN" ###
 - Driver: TM1723
 - Remote: hk32f030mf4p6(Cortex M0)
+- Connector 3 pin triangular WHITE
 - Support ❌
 - Work in progress ;) 
 
