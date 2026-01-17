@@ -19,8 +19,10 @@
   
 
 ### Version V2 "Wrench" ###
-
-- Photos of my controllers on which it works/Zdjęcia moich kontrolerów, na których to działa:
+- Driver: Illegible/polished
+- Remote: Illegible/polished
+- Support ✅
+- Photos of my controllers on which it works/Zdjęcia moich kontrolerów, na których to działa
  
 ![IMG_20260109_223352](https://github.com/user-attachments/assets/1de23130-cdca-46f9-bbbf-cf36d2c90a35)
 ![IMG_20260109_223010](https://github.com/user-attachments/assets/6ab1dce6-81a8-4804-b49a-9e1fc421e449)
@@ -30,15 +32,18 @@
 
 ### Version V1.5 "SUN" ###
 - Work in progress
+- Support ❌
 
 ### Version V1 "SUN" ###
-- Work in progress
+- Driver: TM1723
+- Remote: hk32f030mf4p6(Cortex M0)
+- Support ❌
+- Work in progress ;) 
+
 ![IMG_20260118_001704](https://github.com/user-attachments/assets/25632903-cb24-4965-86d7-d7fb90b41e60)
-
-
-
-
-
+![IMG_20260118_002415](https://github.com/user-attachments/assets/465c0f28-3921-448c-9eca-ede81f39ad3a)
+![IMG_20260118_002425](https://github.com/user-attachments/assets/e2fbf790-00be-4663-9054-a966009aad24)
+![IMG_20260118_002455](https://github.com/user-attachments/assets/ee8683f2-e023-4941-9736-e9bf57b7732c)
 
 
 ### Basic distinction/Podstawowe rozróżnienie ###
