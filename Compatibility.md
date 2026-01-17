@@ -33,6 +33,7 @@
 
 ### Version V1 "SUN" ###
 - Work in progress
+![IMG_20260118_001704](https://github.com/user-attachments/assets/25632903-cb24-4965-86d7-d7fb90b41e60)
 
 
 
