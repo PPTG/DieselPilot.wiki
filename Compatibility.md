@@ -17,6 +17,9 @@
 - Do tego dochodzi jeszcze kolor wtyczki biały albo czarny, a jakby tego było mało są także wersje pośrednie choćby wersja "słoneczkiem" i nowym UI pilota.
 - Natomiast jeśli masz wszystkie potrzebne elementy po prostu spróbuj, być może masz inną wersję ale akurat zadziała nie ma reguły :) 
   
+### Basic distinction/Podstawowe rozróżnienie ###
+
+<img height="400" alt="IMG_20260109_223436" src="https://github.com/user-attachments/assets/7e7978de-8e84-47d3-b46a-30b4f8c237a4" />
 
 ### Version V2 "Wrench" ###
 - Driver: Illegible/polished
@@ -24,12 +27,16 @@
 - Connector 3 pin triangular BLACK
 - Support ✅
 - Photos of my controllers on which it works/Zdjęcia moich kontrolerów, na których to działa
- 
-![IMG_20260109_223352](https://github.com/user-attachments/assets/1de23130-cdca-46f9-bbbf-cf36d2c90a35)
-![IMG_20260109_223010](https://github.com/user-attachments/assets/6ab1dce6-81a8-4804-b49a-9e1fc421e449)
-![IMG_20260109_222952](https://github.com/user-attachments/assets/3ce1a0d0-034f-4481-86bc-d5314c74ba94)
-![IMG_20260116_215934](https://github.com/user-attachments/assets/35157faa-089b-45ea-a119-a5a6b5fcc8b7)
-<img width="500" height="600" alt="IMG_20260109_223436" src="https://github.com/user-attachments/assets/50333d4c-17df-4266-8b8a-35f1514e6fda" />
+<details>
+<summary><strong>📸Galerry <- Click Me</strong></summary>
+<p align="center">
+  <img  height="400" alt="IMG_20260109_223436" src="https://github.com/user-attachments/assets/1de23130-cdca-46f9-bbbf-cf36d2c90a35" />
+  <img  height="400" alt="IMG_20260109_223436" src="https://github.com/user-attachments/assets/6ab1dce6-81a8-4804-b49a-9e1fc421e449" />
+  <img  height="900" alt="IMG_20260109_223436" src="https://github.com/user-attachments/assets/35157faa-089b-45ea-a119-a5a6b5fcc8b7" />
+  <img  height="400" alt="IMG_20260109_223436" src="https://github.com/user-attachments/assets/3ce1a0d0-034f-4481-86bc-d5314c74ba94" />
+  <img  height="300" alt="IMG_20260109_223436" src="https://github.com/user-attachments/assets/50333d4c-17df-4266-8b8a-35f1514e6fda" />
+<p>
+</details>
 
 ### Version V1.5 "SUN" ###
 - Work in progress
@@ -41,16 +48,17 @@
 - Connector 3 pin triangular WHITE
 - Support ❌
 - Work in progress ;) 
+<details>
+<summary><strong>📸Gallery <- Click Me</strong></summary>
+<p align="center">
+  <img  height="400" alt="IMG_20260109_223436" src="https://github.com/user-attachments/assets/25632903-cb24-4965-86d7-d7fb90b41e60" />
+  <img  height="400" alt="IMG_20260109_223436" src="https://github.com/user-attachments/assets/465c0f28-3921-448c-9eca-ede81f39ad3a" />
+  <img  height="900" alt="IMG_20260109_223436" src="https://github.com/user-attachments/assets/e2fbf790-00be-4663-9054-a966009aad24" />
+  <img  height="400" alt="IMG_20260109_223436" src="https://github.com/user-attachments/assets/ee8683f2-e023-4941-9736-e9bf57b7732c" />
+<p>
+</details>
 
-![IMG_20260118_001704](https://github.com/user-attachments/assets/25632903-cb24-4965-86d7-d7fb90b41e60)
-![IMG_20260118_002415](https://github.com/user-attachments/assets/465c0f28-3921-448c-9eca-ede81f39ad3a)
-![IMG_20260118_002425](https://github.com/user-attachments/assets/e2fbf790-00be-4663-9054-a966009aad24)
-![IMG_20260118_002455](https://github.com/user-attachments/assets/ee8683f2-e023-4941-9736-e9bf57b7732c)
 
-
-### Basic distinction/Podstawowe rozróżnienie ###
-
-![Screenshot_20260108_133513](https://github.com/user-attachments/assets/7e7978de-8e84-47d3-b46a-30b4f8c237a4)
 
 
 
