@@ -1,5 +1,5 @@
 
-### Compatibility/Kompatybilność ### 
+### Compatibility ### 
 
 ============EN================
 - In this project, I focus only on the blue controller.
