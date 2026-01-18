@@ -1,6 +1,3 @@
-
-### Compatibility ### 
-
 ============EN================
 - In this project, I focus only on the blue controller.
 - I performed all tests on V2 controllers (according to Chinese sales platforms).
