@@ -22,6 +22,7 @@
 - Driver: Illegible/polished
 - Remote: Illegible/polished
 - Connector 3 pin triangular BLACK
+- RF communication speed: 6.6 kbps
 - Support ✅
 - Photos of my controllers on which it works/Zdjęcia moich kontrolerów, na których to działa
 <details>
@@ -43,8 +44,8 @@
 - Driver: TM1723
 - Remote: hk32f030mf4p6(Cortex M0)
 - Connector 3 pin triangular WHITE
-- Support ❌
-- Work in progress ;) 
+- RF communication speed: 2.4 kbps
+- Support in progress ;) 
 <details>
 <summary><strong>📸Gallery <- Click Me</strong></summary>
 <p align="center">
