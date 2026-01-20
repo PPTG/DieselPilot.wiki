@@ -45,7 +45,7 @@
 - Remote: hk32f030mf4p6(Cortex M0)
 - Connector 3 pin triangular WHITE
 - RF communication speed: 2.4 kbps
-- Support in progress ;) 
+- Support ❌ in progress ;) 
 <details>
 <summary><strong>📸Gallery <- Click Me</strong></summary>
 <p align="center">
