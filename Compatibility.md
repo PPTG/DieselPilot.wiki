@@ -37,8 +37,21 @@
 </details>
 
 ### Version V1.5 "SUN" ###
-- Work in progress
-- Support ❌
+- Driver: Illegible/polished
+- Remote: Illegible/polished
+- Connector 3 pin triangular BLACK
+- RF communication speed: 6.6 kbps
+- Support ✅
+<details>
+<summary><strong>📸Gallery <- Click Me</strong></summary>
+<p align="center">
+  <img  height="400" alt="IMG_20260109_223436" src="https://github.com/user-attachments/assets/91e5c186-853b-4886-84d4-95a70e512940" />
+  <img  height="400" alt="IMG_20260109_223436" src="https://github.com/user-attachments/assets/0f283cd3-dd21-4b08-b39b-02805bf2054f" />
+  <img  height="900" alt="IMG_20260109_223436" src="https://github.com/user-attachments/assets/1e73f31c-baa0-4a6c-9c1d-71299c4c5981" />
+  <img  height="900" alt="IMG_20260109_223436" src="https://github.com/user-attachments/assets/35157faa-089b-45ea-a119-a5a6b5fcc8b7" />
+<p>
+</details>
+
 
 ### Version V1 "SUN" ###
 - Driver: TM1723
