@@ -47,7 +47,7 @@
 <p align="center">
   <img  height="400" alt="IMG_20260109_223436" src="https://github.com/user-attachments/assets/91e5c186-853b-4886-84d4-95a70e512940" />
   <img  height="400" alt="IMG_20260109_223436" src="https://github.com/user-attachments/assets/0f283cd3-dd21-4b08-b39b-02805bf2054f" />
-  <img  height="900" alt="IMG_20260109_223436" src="https://github.com/user-attachments/assets/1e73f31c-baa0-4a6c-9c1d-71299c4c5981" />
+  <img  height="400" alt="IMG_20260109_223436" src="https://github.com/user-attachments/assets/1e73f31c-baa0-4a6c-9c1d-71299c4c5981" />
   <img  height="900" alt="IMG_20260109_223436" src="https://github.com/user-attachments/assets/35157faa-089b-45ea-a119-a5a6b5fcc8b7" />
 <p>
 </details>
@@ -58,7 +58,7 @@
 - Remote: hk32f030mf4p6(Cortex M0)
 - Connector 3 pin triangular WHITE
 - RF communication speed: 2.4 kbps
-- Support ❌ in progress ;) 
+- Support ❌
 <details>
 <summary><strong>📸Gallery <- Click Me</strong></summary>
 <p align="center">
@@ -68,6 +68,15 @@
   <img  height="400" alt="IMG_20260109_223436" src="https://github.com/user-attachments/assets/ee8683f2-e023-4941-9736-e9bf57b7732c" />
 <p>
 </details>
+DESCRIPTION:
+
+#EN
+- A very limited microcontroller, it sends only one value per frame. I managed to read it, but even if I add support, using this version means no LCD functionality and no original remote control, because DieselPilot would have to jump between menus to retrieve values one by one. In newer versions, everything works: the original DieselPilot remote control and the LCD controller, because it is more powerful and sends everything in the background via RF.
+
+#PL
+- Bardzo limitowany mikrokontroler, wysyła tylko jedną wartość co ramkę, udało mi się go rozczytać natomiast nawet jak dodam wsparcie użycie tej wersji oznacza brak funkcjonalności lcd oraz oryginalnego pilota ze względu na to ,że DieselPilot musiałby przeskakiwać między menu, aby pobierać wartości pojedynczo. W nowszych wersjach działa wszystko DieselPilot oryginalny Pilot oraz LCD kontrolera bo jest mocniejszy i wszystko wysyła w tle przez RF
+
+
 
 
 
