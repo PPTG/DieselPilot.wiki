@@ -98,8 +98,8 @@ This is the key to understanding the entire protocol:
 
 | CODE | ERROR DESCRIPTION                               |
 |------|-------------------------------------------------|
-| 0x00 | ✅ NO ERROR - normal operation                 |
-| 0x01 | ⚡ ON - Starting / Preparation phase           |
+| 0x00 | ✅ NORMAL - For OFF state                      |
+| 0x01 | ✅ NORMAL - For ON state                       |
 | 0x02 | 🔋 UNDERVOLTAGE - Supply voltage too low       |
 | 0x03 | ⚡ OVERVOLTAGE - Supply voltage too high       |
 | 0x04 | 🔌 SPARK PLUG ERROR - Glow plug failure        |
@@ -468,8 +468,8 @@ To jest klucz do zrozumienia całego protokołu:
 
 | KOD  | OPIS BŁĘDU                                      |
 |------|-------------------------------------------------|
-| 0x00 | ✅ BRAK BŁĘDU - normalna praca                 |
-| 0x01 | ⚡ ON - Uruchamianie / Przygotowanie           |
+| 0x00 | ✅ Normalny - Dla stanu OFF                    |
+| 0x01 | ✅ Normalny - Dla stanu ON                     |
 | 0x02 | 🔋 UNDERVOLTAGE - Zbyt niskie napięcie         |
 | 0x03 | ⚡ OVERVOLTAGE - Zbyt wysokie napięcie         |
 | 0x04 | 🔌 SPARK PLUG ERROR - Błąd świecy żarowej     |
