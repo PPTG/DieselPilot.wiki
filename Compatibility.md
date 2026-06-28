@@ -58,7 +58,7 @@
 - Remote: hk32f030mf4p6(Cortex M0)
 - Connector 3 pin triangular WHITE
 - RF communication speed: 2.4 kbps
-- Support ❌
+- Support ✅ (V1.3)
 <details>
 <summary><strong>📸Gallery <- Click Me</strong></summary>
 <p align="center">
@@ -71,10 +71,10 @@
 DESCRIPTION:
 
 #EN
-- A very limited microcontroller, it sends only one value per frame. I managed to read it, but even if I add support, using this version means no LCD functionality and no original remote control, because DieselPilot would have to jump between menus to retrieve values one by one. In newer versions, everything works: the original DieselPilot remote control and the LCD controller, because it is more powerful and sends everything in the background via RF.
+- A very limited microcontroller—it sends only one value per frame. I managed to read it, but the LCD panel and the original remote control don’t work because DieselPilot has to switch between menus to retrieve values one by one. In newer versions, everything works—DieselPilot, the original remote, and the controller’s LCD—because it’s more powerful and sends everything in the background via RF.
 
 #PL
-- Bardzo limitowany mikrokontroler, wysyła tylko jedną wartość co ramkę, udało mi się go rozczytać natomiast nawet jak dodam wsparcie użycie tej wersji oznacza brak funkcjonalności lcd oraz oryginalnego pilota ze względu na to ,że DieselPilot musiałby przeskakiwać między menu, aby pobierać wartości pojedynczo. W nowszych wersjach działa wszystko DieselPilot oryginalny Pilot oraz LCD kontrolera bo jest mocniejszy i wszystko wysyła w tle przez RF
+- Bardzo limitowany mikrokontroler, wysyła tylko jedną wartość co ramkę, udało mi się go rozczytać  brak funkcjonalności panelu lcd oraz oryginalnego pilota ze względu na to ,że DieselPilot musi przeskakiwać między menu, aby pobierać wartości pojedynczo. W nowszych wersjach działa wszystko DieselPilot oryginalny Pilot oraz LCD kontrolera bo jest mocniejszy i wszystko wysyła w tle przez RF
 
 
 
